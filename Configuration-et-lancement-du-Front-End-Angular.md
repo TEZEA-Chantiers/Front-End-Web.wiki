@@ -2,7 +2,7 @@
 
 Tout d'abord, il faut avoir npm installer sur sa machine, vous pouvez suivre ce lien : https://lesbricodeurs.fr/articles/Comment-installer-npm-proprement/
 
-Pour installer `angular` et `angular material` il faut en premier lieu se déplacer à la racine du projet.
+Pour installer `angular` et `angular material` il faut en premier lieu **se déplacer à la racine du projet**.
 Ensuite il faut utiliser npm pour installer angular cli et angular material: 
 ```
 npm install @angular/cli
