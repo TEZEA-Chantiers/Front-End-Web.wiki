@@ -1,4 +1,4 @@
-## prérequis et installation
+## Prérequis et installation
 
 Tout d'abord, il faut avoir npm installer sur sa machine, vous pouvez suivre ce lien : https://lesbricodeurs.fr/articles/Comment-installer-npm-proprement/
 
