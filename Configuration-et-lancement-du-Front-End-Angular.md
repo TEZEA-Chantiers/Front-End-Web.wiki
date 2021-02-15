@@ -11,7 +11,7 @@ npm install @angular/cli
 
 npm install @angular/material
 
-npm install --save @angular-material-components/file-input
+npm install @angular-material-components/file-input
 ```
 ## Lancement du projet
 
