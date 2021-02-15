@@ -1,5 +1,7 @@
 ## Prérequis et installation
 
+Il est recommandé d'utiliser npm 6 (https://github.com/angular/angular-cli/issues/19957).
+
 Tout d'abord, il faut avoir npm installer sur sa machine, vous pouvez suivre ce lien : https://lesbricodeurs.fr/articles/Comment-installer-npm-proprement/
 
 Pour installer `angular` et `angular material` il faut en premier lieu **se déplacer à la racine du projet**.
