@@ -10,6 +10,8 @@ Ensuite il faut utiliser npm :
 npm install @angular/cli
 
 npm install @angular/material
+
+npm install --save @angular-material-components/file-input
 ```
 ## Lancement du projet
 
